@@ -1,0 +1,31 @@
+{
+  "name": "promptly",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "check:heuristics": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON tools/heuristics-check.mjs",
+    "check:ai": "node tools/ai-check.mjs",
+    "check:visual": "node tools/visual-check.mjs",
+    "stub:ai": "node tools/ai-stub-server.mjs",
+    "proxy:ai": "node tools/ai-recording-proxy.mjs",
+    "eval:live": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON tools/live-ai-eval.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^1.45.0",
+    "next": "16.3.5",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.3",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^5.9.0"
+  }
+}
